@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Node.js-20.0.0-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-5.x-black?style=flat-square&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-8.x-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/License-ISC-blue?style=flat-square" />
 </p>
 
 ---
@@ -390,17 +389,6 @@ AgroLink-online-main/
 - **Input Validation** - Comprehensive data validation
 - **CORS Protection** - Cross-origin request security
 
-
-
-## 📄 **License**
-
-This project is licensed under the ISC License.
-
-## 📞 **Support**
-
-For support and questions, please contact the development team or create an issue in the repository.
-
----
 
 <div align="center">
 
